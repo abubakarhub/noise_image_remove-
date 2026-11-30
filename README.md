@@ -1,7 +1,7 @@
 # Image Noise Removal using Digital Image Processing Filters
 
 Minor Project (ARP-455) · B.Tech IIoT · USAR, GGSIPU East Delhi Campus
-Abubakar Siddiqui (08019051723) · Supervisor: Ms. Anuj Kumar
+Supervisor: Ms. Anuj Kumar
 
 Four noise models (salt-and-pepper, Gaussian, speckle, Poisson) are added to clean
 images, removed with four spatial filters (mean, median, Gaussian, bilateral), and
